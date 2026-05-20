@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Welcome - Our Platform",
+  title: "Created using Devloop",
   description: "Welcome to our modern web application platform",
 };
 
